@@ -13,7 +13,18 @@ const app = express();
 
 app.use(express.json());
 
-app.use(cors({ origin: "http://localhost:5173" }));
+const allowedOrigins = [
+    "http://localhost:5173",
+    "http://localhost:5174",
+    "https://medi-queue-blush.vercel.app",
+    process.env.CLIENT_URL
+].filter(Boolean);
+
+app.use(cors({
+    origin: allowedOrigins,
+    credentials: true
+}));
+
 
 app.use("/api/auth", authRoutes);
 app.use("/api/doctors", doctorRoutes);
