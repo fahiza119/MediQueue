@@ -163,6 +163,8 @@ Open the local URL displayed by Vite in your browser.
 
 Screenshots of the application will be added here.
 
+![MediQueue Homepage](screenshots/homepage.png)
+
 ## Future Enhancements
 
 - Real-time queue updates
