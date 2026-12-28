@@ -165,6 +165,18 @@ Screenshots of the application will be added here.
 
 ![MediQueue Homepage](screenshots/homepage.png)
 
+### Patient Dashboard
+![Patient Dashboard](screenshots/patient-dashboard.png)
+
+### Doctor Dashboard
+![Doctor Dashboard](screenshots/doctor-dashboard.png)
+
+### Receptionist Dashboard
+![Receptionist Dashboard](screenshots/receptionist-dashboard.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
 ## Future Enhancements
 
 - Real-time queue updates
