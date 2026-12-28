@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" role="img" aria-labelledby="title">
+  <title id="title">MediQueue logo</title>
+
+  <!-- Teal medical icon -->
+  <rect x="2" y="4" width="40" height="40" rx="12" fill="#286d78"></rect>
+  <path d="M19 11h6v10h10v6H25v10h-6V27H9v-6h10V11Z" fill="#fff"></path>
+
+  <!-- MediQueue wordmark -->
+  <text x="53" y="33" fill="#1e5b65" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="-0.8">MediQueue</text>
+</svg>

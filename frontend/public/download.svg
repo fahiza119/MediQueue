@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <!-- Teal background for the browser tab icon -->
+  <rect width="48" height="48" rx="14" fill="#286d78"></rect>
+
+  <!-- White medical cross -->
+  <path d="M21 9h6v12h12v6H27v12h-6V27H9v-6h12V9Z" fill="#fff"></path>
+</svg>
